@@ -1,14 +1,14 @@
 {
-  "versionCode": 16,
-  "versionName": "3.3",
+  "versionCode": 17,
+  "versionName": "3.4",
   "apkUrl": "https://raw.githubusercontent.com/xyz007qw/xlhotwater-updates/main/xlhotwater.apk",
   "apkUrls": [
     "https://raw.githubusercontent.com/xyz007qw/xlhotwater-updates/main/xlhotwater.apk",
     "https://cdn.jsdelivr.net/gh/xyz007qw/xlhotwater-updates@main/xlhotwater.apk",
     "https://fastly.jsdelivr.net/gh/xyz007qw/xlhotwater-updates@main/xlhotwater.apk"
   ],
-  "sha256": "51728a362c05cf487b06e8b911cc437ef4d67bead192d34abab04054b6c648a9",
+  "sha256": "c8a2828776218bb66396fec0a6de2321efcfaeb4cd609a021e9ecf72a8d15597",
   "size": 49579,
-  "notes": "v3.3 更新：\n1. 正常计费结束后自动调用余额支付（balancePay），当场结清订单并释放预冻，不再需要去官方 App 手动支付\n2. 下次开阀若发现有“待支付”旧订单，会自动尝试用余额结清后再继续\n3. 修复结束用水失败后按钮无法重试的状态 bug\n4. 如余额不足或自动支付失败，仍会提示到官方 App 处理",
-  "publishedAt": "2026-12-24T14:21:42Z"
+  "notes": "v3.4：\n1. 增加未结束（进行中）订单恢复：重新握手按云端指令关闭结账\n2. 正常计费结束增加详细日志，用于修复辛那结算返回 260005\n3. 保留余额自动支付",
+  "publishedAt": "2026-12-24T14:28:18Z"
 }
