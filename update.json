@@ -1,14 +1,14 @@
 {
-  "versionCode": 12,
-  "versionName": "2.9",
+  "versionCode": 13,
+  "versionName": "3.0",
   "apkUrl": "https://raw.githubusercontent.com/xyz007qw/xlhotwater-updates/main/xlhotwater.apk",
   "apkUrls": [
     "https://raw.githubusercontent.com/xyz007qw/xlhotwater-updates/main/xlhotwater.apk",
     "https://cdn.jsdelivr.net/gh/xyz007qw/xlhotwater-updates@main/xlhotwater.apk",
     "https://fastly.jsdelivr.net/gh/xyz007qw/xlhotwater-updates@main/xlhotwater.apk"
   ],
-  "sha256": "07fa1044e12ad6f30389c72dc69643ab9742b14b8dbe7e615f232abffb68e4cf",
-  "size": 45483,
-  "notes": "首次发布 v2.9：\n1. 账号密码登录（进入主页前必须登录）\n2. 寝室选择（楼栋→楼层→寝室→水控器）\n3. 每台设备自动检测型号（不再假定都是好年华）\n4. 账户余额显示\n5. 应用内检查更新",
-  "publishedAt": "2026-12-24T13:51:10Z"
+  "sha256": "9c1efe2154de1687f7ab12a586218a9f6467a5338a34c4c6222b8a6bca2c2fd6",
+  "size": 49579,
+  "notes": "v3.0 更新：\n1. 修复选错同名寝室（如东区1号楼110 vs 东区7号楼110）导致找不到设备：主页显示「上次使用」一键切回；扫描不到时如附近有你上次用的设备会弹窗提示切换并重试\n2. 保留应用内检查更新（v2.9 起）",
+  "publishedAt": "2026-12-24T13:57:23Z"
 }
