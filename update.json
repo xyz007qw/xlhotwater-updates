@@ -1,14 +1,14 @@
 {
-  "versionCode": 17,
-  "versionName": "3.4",
+  "versionCode": 18,
+  "versionName": "3.5",
   "apkUrl": "https://raw.githubusercontent.com/xyz007qw/xlhotwater-updates/main/xlhotwater.apk",
   "apkUrls": [
     "https://raw.githubusercontent.com/xyz007qw/xlhotwater-updates/main/xlhotwater.apk",
     "https://cdn.jsdelivr.net/gh/xyz007qw/xlhotwater-updates@main/xlhotwater.apk",
     "https://fastly.jsdelivr.net/gh/xyz007qw/xlhotwater-updates@main/xlhotwater.apk"
   ],
-  "sha256": "c8a2828776218bb66396fec0a6de2321efcfaeb4cd609a021e9ecf72a8d15597",
+  "sha256": "3ce87f4dcd9927237859ed1c0280a046b488476531d42ade5a3c4a4b32658082",
   "size": 49579,
-  "notes": "v3.4：\n1. 增加未结束（进行中）订单恢复：重新握手按云端指令关闭结账\n2. 正常计费结束增加详细日志，用于修复辛那结算返回 260005\n3. 保留余额自动支付",
-  "publishedAt": "2026-12-24T14:28:18Z"
+  "notes": "v3.5：\n1. 免费用水仅对好年华（supplierId=1）开放；辛那等 20 字节私有协议不能用 A804/A807 回显，否则云端返回 260005 指令返回结果不合法\n2. 辛那/凯路/乾元通等改用正常计费（结束时自动余额支付）\n3. UI 提示同步修改",
+  "publishedAt": "2026-12-24T14:35:03Z"
 }
