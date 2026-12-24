@@ -1,14 +1,14 @@
 {
-  "versionCode": 13,
-  "versionName": "3.0",
+  "versionCode": 14,
+  "versionName": "3.1",
   "apkUrl": "https://raw.githubusercontent.com/xyz007qw/xlhotwater-updates/main/xlhotwater.apk",
   "apkUrls": [
     "https://raw.githubusercontent.com/xyz007qw/xlhotwater-updates/main/xlhotwater.apk",
     "https://cdn.jsdelivr.net/gh/xyz007qw/xlhotwater-updates@main/xlhotwater.apk",
     "https://fastly.jsdelivr.net/gh/xyz007qw/xlhotwater-updates@main/xlhotwater.apk"
   ],
-  "sha256": "9c1efe2154de1687f7ab12a586218a9f6467a5338a34c4c6222b8a6bca2c2fd6",
+  "sha256": "ce359bb7c2c10aba7827a16ab137abc247a7e9b9ba966f74fd70a92b0324db0d",
   "size": 49579,
-  "notes": "v3.0 更新：\n1. 修复选错同名寝室（如东区1号楼110 vs 东区7号楼110）导致找不到设备：主页显示「上次使用」一键切回；扫描不到时如附近有你上次用的设备会弹窗提示切换并重试\n2. 保留应用内检查更新（v2.9 起）",
-  "publishedAt": "2026-12-24T13:57:23Z"
+  "notes": "v3.1：应用名称统一改为「热水助手」（桌面/启动页不再显示“热水助手 · 登录”）",
+  "publishedAt": "2026-12-24T13:59:56Z"
 }
